@@ -106,7 +106,7 @@ footer {
     placeholder="Search Actor Name..."
     onkeyup="searchActor()">
 </div><div class="container" id="actorList"><div class="card" data-name="yash">
-    <img src="yash.jpg" alt="Yash">
+    <img src="https://placehold.co/400x500?text=Yash" alt="Yash">
     <h2>Yash</h2>
     <p>Age: 40</p>
     <p>Profession: Actor</p>
